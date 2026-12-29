@@ -3,11 +3,12 @@
 I like physics and I'm learning C++ and Python by building things. Most of these
 projects are simulations, and I use AI tools to help build them.
 
-![Matte, glass and metal spheres drawn by my ray tracer](https://raw.githubusercontent.com/saqibbhat07/ray-tracer/main/images/spheres.png)
+[![A simulated black hole with a glowing, warped disc](https://raw.githubusercontent.com/saqibbhat07/black-hole/main/images/black-hole.jpg)](https://github.com/saqibbhat07/black-hole)
 
 ## C++
 
-- [ray-tracer](https://github.com/saqibbhat07/ray-tracer): makes the picture above by following rays of light
+- [black-hole](https://github.com/saqibbhat07/black-hole): the picture above, made by following light around a black hole
+- [ray-tracer](https://github.com/saqibbhat07/ray-tracer): draws glass, metal and matte spheres
 - [nbody-gravity](https://github.com/saqibbhat07/nbody-gravity): planets and stars pulling on each other
 - [ising-model](https://github.com/saqibbhat07/ising-model): a magnet losing its magnetism as it heats up
 - [tiny-json](https://github.com/saqibbhat07/tiny-json): a JSON parser with no dependencies
